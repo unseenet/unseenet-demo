@@ -54,3 +54,24 @@ subject = "Planning the next walk"
 season = "any"
 body = """Next Sunday: the old railway line to the lake and back, about 15 km, flat \
 the whole way. Bring a sandwich. Nadia brings the rest."""
+
+[[post]]
+subject = "Frost on the field path"
+season = "winter"
+written = "llm"
+pictures = ["winter"]
+body = """The grass was stiff with frost this morning and every step sounded like breaking something small. I walked the field path slowly, my breath going ahead of me in little clouds. By the time I turned back, the sun had softened the whiteness into shine, and my boots left dark prints all the way home."""
+
+[[post]]
+subject = "Watching for meteors in the cold"
+season = "winter"
+written = "llm"
+pictures = ["night sky"]
+body = """I wrapped up in everything I own, sat on the step with a thermos, and tipped my head back. The cold made my eyes water, so the stars swam a little, but I counted four quick scratches across the dark before my toes went numb. Worth it, I think. The sky does not hurry for anyone, and I am learning not to either."""
+
+[[post]]
+subject = "First snow on the ridge"
+season = "winter"
+written = "llm"
+pictures = ["mountains"]
+body = """Went up while the snow was still falling and the whole ridge had gone quiet, the way it does when everything is covered at once. I followed a line of small tracks that wandered off sideways into the whiteness and left them be. Coming down, my own footprints were the only ones I could still read."""
