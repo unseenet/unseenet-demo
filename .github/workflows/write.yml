@@ -1,5 +1,6 @@
 # New posts for the pool, written by a language model (tools/write_pool.py) - as a pull
-# request, so a person reads and edits them before the weekly run ever uses them.
+# request, so a person reads and edits them before the weekly run ever uses them. There is
+# only ever one, from the branch pool-posts: while it waits, new posts are added to it.
 # On the 1st of every month, and by hand from the Actions tab.
 name: Write for the pool
 
@@ -26,6 +27,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Go on from the pull request that waits, if there is one
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "$(gh pr list --head pool-posts --state open --json number -q '.[].number')" ]; then
+            git fetch -q origin pool-posts
+            git switch -q -C pool-posts FETCH_HEAD
+          fi
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
@@ -45,13 +55,18 @@ jobs:
           if git diff --quiet -- content/pool; then
             echo "Nothing new was written."; exit 0
           fi
-          branch="pool/$(date -u +%Y-%m-%d-%H%M)"
+          branch=pool-posts
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$branch"
+          git switch -C "$branch"
           git add content/pool
           git commit -q -m "New posts for the pool, written by a language model - to be read"
-          git push -q origin "$branch"
+          git push -qf origin "$branch"
+          if [ -n "$(gh pr list --head "$branch" --state open --json number -q '.[].number')" ]; then
+            { echo "More posts were added:"; echo; echo '```'; cat written.log; echo '```'; } > more.md
+            gh pr comment "$branch" --body-file more.md
+            exit 0
+          fi
           {
             echo "New posts for the pool, written by a language model (\`written = \"llm\"\`)."
             echo
