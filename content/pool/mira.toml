@@ -106,3 +106,24 @@ tags = ["books", "spoiler"]
 body = """Finished the lighthouse novel from the holds shelf. I did not see it coming: \
 the keeper was the narrator's own brother all along, and he never left the island. \
 Don't read this if it is still on your list - and then do read it."""
+
+[[post]]
+subject = "Pepper and Biscuit in their cozy fleece"
+season = "winter"
+written = "llm"
+pictures = ["guineapigs"]
+body = """I lined the guinea pig cage with extra fleece for the cold spell, and Pepper immediately burrowed under it like she’s nesting in hay. Biscuit followed, squeaking until I offered a sprig of parsley. They looked like two warm potatoes."""
+
+[[post]]
+subject = "Winter reading recommendations"
+season = "winter"
+written = "llm"
+pictures = ["home"]
+body = """I built a winter reading display at the library today, pulling out stories about snowstorms and warm kitchens. A regular checked out three books and asked if I’d read them all. I told her I was working on it, one tea at a time."""
+
+[[post]]
+subject = "Dried mint from the garden"
+season = "winter"
+written = "llm"
+pictures = ["garden"]
+body = """I crumbled the last of my garden mint into a teapot this morning, steam rising against the kitchen window. The garden is quiet under snow, but the tea tastes green and bright. Biscuit sniffed the rim and decided he wanted none of it."""
