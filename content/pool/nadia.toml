@@ -54,3 +54,24 @@ season = "autumn"
 body = """Packed a loaf, butter and cheese for Ines' walk on Sunday. If you come, you \
 eat. Those are the rules."""
 comments = [{by = "ines", body = "Best rules I've ever heard."}]
+
+[[post]]
+subject = "Four a.m., stars still out"
+season = "winter"
+written = "llm"
+pictures = ["night sky"]
+body = """The stars were still out when I unlocked the bakery at four. I lit the ovens first, then shaped my loaves by lamplight while the kitchen slowly warmed around me. By the time the sky went grey, the first rack was already in."""
+
+[[post]]
+subject = "Gordon's winter sulks"
+season = "winter"
+written = "llm"
+pictures = ["winter"]
+body = """Gordon always slows down in January, sulking in his jar like the cold is a personal insult. I've moved him to the shelf above the proofing cabinet, the warmest spot in the bakery, and he's started bubbling again. Nine years old and he still likes to be looked after."""
+
+[[post]]
+subject = "Warm loaves for cold hands"
+season = "winter"
+written = "llm"
+pictures = ["winter"]
+body = """Frost on the bakery windows this morning and a queue of cold noses at the door. Everyone tucks a warm loaf under their arm like they're carrying a small animal home. Winter is when I remember exactly why I do this."""
