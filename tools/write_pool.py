@@ -32,11 +32,24 @@ sys.path.insert(0, str(ROOT))
 import almanac  # noqa: E402
 
 
-def ask(llm: dict, key: str, prompt: str) -> str | None:
-    """The first model's answer that has text; each tried once (fails count on free plans)."""
+def posts_in(text: str) -> list | None:
+    """The JSON list of posts in an answer, or None if there is none."""
+    m = re.search(r"\[.*\]", text, re.S)
+    try:
+        posts = json.loads(m.group(0)) if m else None
+    except json.JSONDecodeError:
+        return None
+    return posts if isinstance(posts, list) and posts else None
+
+
+def ask(llm: dict, key: str, prompt: str) -> list:
+    """The posts from the first model whose answer has them; each model tried once (fails
+    count on free plans). An empty answer, or one without a JSON list, goes to the next."""
     for model in llm["models"]:
         body = json.dumps({"model": model, "messages": [{"role": "user", "content": prompt}],
-                           "temperature": 0.9, "max_tokens": 2500}).encode()
+                           "temperature": 0.9, "max_tokens": 2500,
+                           # a thinking model must not spend all of max_tokens before it answers
+                           "reasoning": {"effort": "low", "exclude": True}}).encode()
         req = urllib.request.Request(llm["url"].rstrip("/") + "/chat/completions", data=body,
                                      headers={"Content-Type": "application/json",
                                               **({"Authorization": f"Bearer {key}"} if key else {})})
@@ -46,11 +59,16 @@ def ask(llm: dict, key: str, prompt: str) -> str | None:
         except Exception as exc:  # noqa: BLE001 - any failure: the next model
             print(f"  {model}: {str(exc)[:100]}")
             continue
-        if text.strip():
-            print(f"  {model}: answered")
-            return text
-        print(f"  {model}: an empty answer")
-    return None
+        if not text.strip():
+            print(f"  {model}: an empty answer")
+            continue
+        posts = posts_in(text)
+        if posts is None:
+            print(f"  {model}: an answer without the list of posts")
+            continue
+        print(f"  {model}: answered")
+        return posts
+    return []
 
 
 def words(subject: str) -> set[str]:
@@ -134,14 +152,9 @@ def main() -> None:
             f"{sorted(themes)}; else leave it out.\n"
             'Answer with JSON only: [{"subject": "...", "body": "...", "picture": "..."}, ...]')
         print(f"{name}:")
-        text = ask(llm, key, prompt)
-        m = re.search(r"\[.*\]", text or "", re.S)
-        try:
-            posts = json.loads(m.group(0)) if m else []
-        except json.JSONDecodeError:
-            posts = []
+        posts = ask(llm, key, prompt)
         kept = []
-        for post in posts if isinstance(posts, list) else []:
+        for post in posts:
             g = good(post, name, p["display"], themes, taken)
             if g:
                 kept.append(g)
@@ -155,7 +168,7 @@ def main() -> None:
                 kept = []
             else:
                 path.write_text(new)
-        print(f"  kept {len(kept)} of {len(posts) if isinstance(posts, list) else 0}")
+        print(f"  kept {len(kept)} of {len(posts)}")
         written += len(kept)
     print(f"{written} new posts for the {season}")
 

@@ -21,5 +21,7 @@ passphrase = "demo"               # the vault lives only for the run
 # without OPENROUTER_API_KEY, or when none answers, the demo runs without it.
 url = "https://openrouter.ai/api/v1"
 key_env = "OPENROUTER_API_KEY"
-models = ["google/gemma-4-31b-it:free", "google/gemma-4-26b-a4b-it:free",
-          "thinkingmachines/inkling-small:free", "openrouter/free"]
+# The Gemma models answered 429 in every run since October 2026, and inkling-small is gone
+# (unseenet-demo#25).
+models = ["z-ai/glm-5.3:free", "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "nvidia/nemotron-3.5-super-vl:free", "openrouter/free"]
