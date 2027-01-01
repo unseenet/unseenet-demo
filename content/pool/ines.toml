@@ -117,3 +117,24 @@ season = "winter"
 written = "llm"
 pictures = ["home"]
 body = """I turned back as the temperature dropped, my breath clouding in front of me. Above the field, a few bright stars stayed with me all the way to the door."""
+
+[[post]]
+subject = "Ice on the creek crossing"
+season = "winter"
+written = "llm"
+pictures = ["winter"]
+body = """I stopped where the trail meets the creek, the water still moving beneath a lid of clear ice. My boots stayed dry this time, and I crouched to watch air bubbles frozen in the act of rising. The current sang a muffled song under the white hush."""
+
+[[post]]
+subject = "Moonrise over the snowy meadow"
+season = "winter"
+written = "llm"
+pictures = ["night sky"]
+body = """The moon came up huge and pale behind the hill, turning the field into something close to daylight. Shadows of the few standing trees stretched long and blue across the crust. I walked home by that light without needing my headlamp."""
+
+[[post]]
+subject = "The sound of snow at midnight"
+season = "winter"
+written = "llm"
+pictures = ["winter"]
+body = """No wind, no voices, just the soft crush of each step I took on the packed lane. The cold made the sound sharp and small, like the snow was speaking back. Orion stood shoulder-high above the rooftops, steady as a promise."""

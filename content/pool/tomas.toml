@@ -73,3 +73,24 @@ season = "winter"
 written = "llm"
 pictures = ["home"]
 body = """I lined up the last jars of summer honey where the morning light catches them. The gold looks like stored sunlight against the gray winter glass. Soon I will take a few to the Saturday market with my beeswax candles."""
+
+[[post]]
+subject = "Winter candy for the bees"
+season = "winter"
+written = "llm"
+pictures = ["winter"]
+body = """I pressed a new batch of sugar candy today and slid it over the strongest colonies. It is insurance, nothing more, but my hands smelled of honey for hours afterwards. The bees deserve a little sweetness while the frost holds."""
+
+[[post]]
+subject = "Lifting the back corner"
+season = "winter"
+written = "llm"
+pictures = ["winter"]
+body = """Once a week I go out and tip each hive gently by its back corner to guess its weight. Six hives, six small answers. Some feel like a sack of grain, and one feels worryingly light, so I will look again on Saturday."""
+
+[[post]]
+subject = "Candle light on short days"
+season = "winter"
+written = "llm"
+pictures = ["home"]
+body = """On dark afternoons I pour beeswax candles for the Saturday market, and the whole kitchen smells of summer hives. It is a strange comfort, burning the wax the bees made while they sleep through the frost. The seasons fold into each other that way."""
