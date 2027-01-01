@@ -26,14 +26,21 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
+      # main is merged in, so the script and its models are always main's, not the ones the
+      # branch was made with (unseenet-demo#25).
       - name: Go on from the pull request that waits, if there is one
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -n "$(gh pr list --head pool-posts --state open --json number -q '.[].number')" ]; then
             git fetch -q origin pool-posts
             git switch -q -C pool-posts FETCH_HEAD
+            git merge -q --no-edit origin/main
           fi
 
       - uses: actions/setup-python@v5
@@ -56,8 +63,6 @@ jobs:
             echo "Nothing new was written."; exit 0
           fi
           branch=pool-posts
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -C "$branch"
           git add content/pool
           git commit -q -m "New posts for the pool, written by a language model - to be read"
