@@ -127,3 +127,45 @@ season = "winter"
 written = "llm"
 pictures = ["garden"]
 body = """I crumbled the last of my garden mint into a teapot this morning, steam rising against the kitchen window. The garden is quiet under snow, but the tea tastes green and bright. Biscuit sniffed the rim and decided he wanted none of it."""
+
+[[post]]
+subject = "The winter hay delivery"
+season = "winter"
+written = "llm"
+pictures = ["guineapigs"]
+body = """The new bale of hay arrived today, and Pepper inspected every corner before deciding it was acceptable. Biscuit simply burrowed in and stayed there while I filled the rack. There is something very satisfying about knowing the cupboard is full of hay when the wind is rattling the windows."""
+
+[[post]]
+subject = "Snowy morning at the returns desk"
+season = "winter"
+written = "llm"
+pictures = ["winter"]
+body = """I opened the library this morning with snow melting off my boots and a cart of returned books waiting by the desk. Someone had tucked a recipe card for ginger biscuits inside one of them, which made my tea break feel very festive. I spent the quiet hour matching holds to the shelf and trying not to look at the clock."""
+
+[[post]]
+subject = "A blanket for Biscuit"
+season = "winter"
+written = "llm"
+pictures = ["guineapigs"]
+body = """Biscuit has decided that the old green blanket is his personal fortress, and he glares at Pepper if she comes near. I warmed a cup of tea and watched them settle into their fleece while the garden went grey outside. Pepper still got the best corner, of course."""
+
+[[post]]
+subject = "Seed catalogs arriving early"
+season = "winter"
+written = "llm"
+pictures = ["garden"]
+body = """The first seed catalog slipped through the letter slot this morning, pages still cool from the post. I turned the pages with a mug of chamomile, dreaming of tomato varieties I have no room for. Pepper watched from her hay pile, utterly unimpressed by my ambitions."""
+
+[[post]]
+subject = "Biscuit's wheeking at breakfast"
+season = "winter"
+written = "llm"
+pictures = ["guineapigs"]
+body = """Biscuit has decided the fridge door opening is the most important sound in the house. He perches on his hideout roof, nose tilted up, wheeking at a volume that wakes the neighbors. Pepper just eats her cucumber slice and ignores the performance."""
+
+[[post]]
+subject = "A stack of borrowed mysteries"
+season = "winter"
+written = "llm"
+pictures = ["home"]
+body = """Three patrons returned their cozy mysteries yesterday, all with bookmarks still tucked at chapter twelve. I reshelved them in the morning light, reading the dedications like gossip. Tonight I'll borrow one myself and read under the kitchen lamp."""

@@ -54,3 +54,45 @@ season = "autumn"
 body = """Packed a loaf, butter and cheese for Ines' walk on Sunday. If you come, you \
 eat. Those are the rules."""
 comments = [{by = "ines", body = "Best rules I've ever heard."}]
+
+[[post]]
+subject = "Four a.m., stars still out"
+season = "winter"
+written = "llm"
+pictures = ["night sky"]
+body = """The stars were still out when I unlocked the bakery at four. I lit the ovens first, then shaped my loaves by lamplight while the kitchen slowly warmed around me. By the time the sky went grey, the first rack was already in."""
+
+[[post]]
+subject = "Gordon's winter sulks"
+season = "winter"
+written = "llm"
+pictures = ["winter"]
+body = """Gordon always slows down in January, sulking in his jar like the cold is a personal insult. I've moved him to the shelf above the proofing cabinet, the warmest spot in the bakery, and he's started bubbling again. Nine years old and he still likes to be looked after."""
+
+[[post]]
+subject = "Warm loaves for cold hands"
+season = "winter"
+written = "llm"
+pictures = ["winter"]
+body = """Frost on the bakery windows this morning and a queue of cold noses at the door. Everyone tucks a warm loaf under their arm like they're carrying a small animal home. Winter is when I remember exactly why I do this."""
+
+[[post]]
+subject = "Frost on the bakery window"
+season = "winter"
+written = "llm"
+pictures = ["winter"]
+body = """I came in at three and the window was all ferns of frost, glowing under the street lamp. The oven made the whole room smell like caramel and steam while outside everything was silver and still. Winter baking always feels like holding a small lantern against the dark."""
+
+[[post]]
+subject = "Snow on the flour sacks"
+season = "winter"
+written = "llm"
+pictures = ["bread"]
+body = """The delivery van arrived with snow still dusted on the flour sacks, and I carried them in one by one, each one cold as a stone from the yard. By noon the flour had warmed to room temperature, soft and sleepy in the bin. Even the flour needs waking up gently this time of year."""
+
+[[post]]
+subject = "Gordon sleeps in the cold corner"
+season = "winter"
+written = "llm"
+pictures = ["home"]
+body = """I moved Gordon to the warmest shelf by the proofing oven, because the corner where he usually sits has turned icy and he rises too slowly there. He puffed up grateful within the hour, all bubbles and bluster. Nine winters together and I still check on him before I check on myself."""

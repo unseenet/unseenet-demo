@@ -74,3 +74,24 @@ season = "autumn"
 written = "llm"
 pictures = ["radio"]
 body = """The radio club is busy preparing for the colder months ahead. We are sharing tips on how to keep our vintage equipment running smoothly in the damp weather."""
+
+[[post]]
+subject = "Winter propagation on the low bands"
+season = "winter"
+written = "llm"
+pictures = ["winter"]
+body = """The long dark evenings are finally here, and forty metres has been alive after supper. Last night I worked a station well to the east with just my wire and a few watts. There is something about cold, still air that makes the signals ring."""
+
+[[post]]
+subject = "Restoring a wartime key"
+season = "winter"
+written = "llm"
+pictures = ["radio"]
+body = """I spent the afternoon cleaning up a straight key that had been sitting in a drawer for years. The contacts needed polishing and the spring needed a gentle bend, but now it sings. My fist is rusty, yet the old rhythm comes back quicker than I expected."""
+
+[[post]]
+subject = "Antenna work in the frost"
+season = "winter"
+written = "llm"
+pictures = ["winter"]
+body = """Frost on the ropes, numb fingers, and a new dipole finally up between the trees. Every winter I promise myself I will do this work in autumn, and every winter I am out there in the cold anyway. The first contact through the fresh wire made it all worthwhile."""
